@@ -1,0 +1,421 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1A1A1A;
+    background-color: #F5F5F5;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 32px;
+    padding: 24px 20px;
+    background-color: #2C5F8D;
+    color: white;
+    border-radius: 8px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    font-size: 24px;
+    font-weight: normal;
+    opacity: 0.95;
+}
+
+/* Main Content */
+main {
+    background-color: white;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 24px;
+}
+
+/* Search Section */
+.search-box {
+    margin-bottom: 12px;
+}
+
+#medication-search {
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    border: 2px solid #2C5F8D;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#medication-search:focus {
+    border-color: #1A4A6D;
+    box-shadow: 0 0 0 3px rgba(44, 95, 141, 0.1);
+}
+
+.search-hint {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Search Results */
+.search-results {
+    margin-top: 16px;
+}
+
+.result-item {
+    padding: 16px;
+    margin-bottom: 12px;
+    background-color: #F5F5F5;
+    border: 2px solid #2C5F8D;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    min-height: 44px;
+}
+
+.result-item:hover {
+    background-color: #2C5F8D;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.result-item h4 {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.result-item p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Medication Detail Card */
+.medication-detail {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.medication-card {
+    padding: 20px;
+}
+
+.medication-header {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 3px solid #2C5F8D;
+}
+
+.medication-header h3 {
+    font-size: 28px;
+    color: #2C5F8D;
+    margin-bottom: 8px;
+}
+
+.brand-names {
+    font-size: 18px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Info Sections */
+.medication-info {
+    margin-bottom: 24px;
+}
+
+.info-section {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background-color: #F5F5F5;
+    border-radius: 8px;
+    border-left: 4px solid #2C5F8D;
+}
+
+.warning-section {
+    background-color: #FFF5F5;
+    border-left: 4px solid #C41E3A;
+}
+
+.info-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.info-content {
+    flex: 1;
+}
+
+.info-content h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #2C5F8D;
+}
+
+.warning-section .info-content h4 {
+    color: #C41E3A;
+}
+
+.info-content p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Buttons */
+.btn-primary {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #2C5F8D;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    min-height: 44px;
+}
+
+.btn-primary:hover {
+    background-color: #1A4A6D;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* Error Message */
+.error-message {
+    padding: 20px;
+    background-color: #FFF5F5;
+    border: 2px solid #C41E3A;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#error-text {
+    font-size: 18px;
+    color: #C41E3A;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.available-list {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.available-list h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #1A1A1A;
+}
+
+.available-list button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+    background-color: #F5F5F5;
+    border: 2px solid #2C5F8D;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: left;
+    transition: all 0.2s;
+    min-height: 44px;
+}
+
+.available-list button:hover {
+    background-color: #2C5F8D;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+.disclaimer {
+    font-size: 12px;
+    font-style: italic;
+    color: #999;
+}
+
+/* Responsive Design */
+
+/* Tablets (768px and below) */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .medication-header h3 {
+        font-size: 24px;
+    }
+
+    .btn-primary {
+        font-size: 16px;
+    }
+}
+
+/* Mobile (428px and below) */
+@media screen and (max-width: 428px) {
+    .container {
+        padding: 12px;
+    }
+
+    header {
+        padding: 20px 16px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    header h2 {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    #medication-search {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .medication-header h3 {
+        font-size: 22px;
+    }
+
+    .brand-names {
+        font-size: 16px;
+    }
+
+    .info-section {
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .info-icon {
+        font-size: 20px;
+    }
+
+    .info-content h4 {
+        font-size: 16px;
+    }
+
+    .info-content p {
+        font-size: 15px;
+    }
+
+    .result-item h4 {
+        font-size: 18px;
+    }
+}
+
+/* Very Small Mobile (320px) */
+@media screen and (max-width: 320px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    header h2 {
+        font-size: 16px;
+    }
+
+    .medication-header h3 {
+        font-size: 20px;
+    }
+}
+
+/* Accessibility Enhancements */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    .info-section {
+        border: 2px solid #1A1A1A;
+    }
+
+    .warning-section {
+        border: 2px solid #C41E3A;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background-color: white;
+    }
+
+    .search-box,
+    .search-hint,
+    .btn-primary {
+        display: none;
+    }
+
+    .medication-card {
+        page-break-inside: avoid;
+    }
+}

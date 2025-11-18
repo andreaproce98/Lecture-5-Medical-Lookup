@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope Street Health - Medication Lookup</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Hope Street Health</h1>
+            <h2>Medication Lookup</h2>
+        </header>
+
+        <main>
+            <div id="search-section">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="medication-search" 
+                        placeholder="Type medication name..."
+                        aria-label="Search for medication"
+                        autocomplete="off"
+                    >
+                </div>
+                <p class="search-hint">Try searching: Lisinopril, Metformin, or Zoloft</p>
+                
+                <div id="search-results" class="search-results"></div>
+            </div>
+
+            <div id="medication-detail" class="medication-detail" style="display: none;">
+                <div class="medication-card">
+                    <div class="medication-header">
+                        <h3 id="med-generic-name"></h3>
+                        <p id="med-brand-names" class="brand-names"></p>
+                    </div>
+
+                    <div class="medication-info">
+                        <div class="info-section">
+                            <div class="info-icon">✅</div>
+                            <div class="info-content">
+                                <h4>Primary Use</h4>
+                                <p id="med-primary-use"></p>
+                            </div>
+                        </div>
+
+                        <div class="info-section">
+                            <div class="info-icon">💊</div>
+                            <div class="info-content">
+                                <h4>How to Take</h4>
+                                <p id="med-how-to-take"></p>
+                            </div>
+                        </div>
+
+                        <div class="info-section warning-section">
+                            <div class="info-icon">⚠️</div>
+                            <div class="info-content">
+                                <h4>Important Warnings</h4>
+                                <p id="med-warnings"></p>
+                            </div>
+                        </div>
+
+                        <div class="info-section">
+                            <div class="info-icon">📋</div>
+                            <div class="info-content">
+                                <h4>Common Side Effects</h4>
+                                <p id="med-side-effects"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="search-again-btn" class="btn-primary">Search Again</button>
+                </div>
+            </div>
+
+            <div id="error-message" class="error-message" style="display: none;">
+                <p id="error-text"></p>
+                <div id="available-medications" class="available-list"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Hope Street Health Center • South Los Angeles • Free Community Resource</p>
+            <p class="disclaimer">This tool provides basic medication information only. Always consult with Dr. Chen or a healthcare provider for medical advice.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
